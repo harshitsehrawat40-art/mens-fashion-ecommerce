@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>AUREUS STUDIOS | Admin</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"inverse-surface":"#2f3131","surface-container-highest":"#e2e2e2","surface-container-low":"#f3f3f3","tertiary":"#000000","secondary-container":"#fddaac","surface":"#f9f9f9","on-tertiary":"#ffffff","surface-container-lowest":"#ffffff","secondary":"#735a36","on-secondary-fixed-variant":"#594320","on-primary":"#ffffff","primary":"#000000","primary-fixed-dim":"#c8c6c5","surface-variant":"#e2e2e2","on-primary-fixed":"#1c1b1b","on-tertiary-fixed-variant":"#484645","on-error":"#ffffff","on-secondary-container":"#785e39","inverse-on-surface":"#f1f1f1","surface-container-high":"#e8e8e8","tertiary-fixed":"#e6e1df","tertiary-fixed-dim":"#cac6c3","outline-variant":"#c4c7c7","primary-fixed":"#e5e2e1","on-primary-container":"#858383","on-surface":"#1a1c1c","surface-tint":"#5f5e5e","primary-container":"#1c1b1b","tertiary-container":"#1d1b1a","error":"#ba1a1a","on-primary-fixed-variant":"#474646","on-error-container":"#93000a","outline":"#747878","on-background":"#1a1c1c","on-secondary":"#ffffff","surface-dim":"#dadada","surface-container":"#eeeeee","background":"#f9f9f9","on-tertiary-fixed":"#1d1b1a","surface-bright":"#f9f9f9","inverse-primary":"#c8c6c5","on-surface-variant":"#444748","secondary-fixed":"#ffddb0","on-tertiary-container":"#868381","on-secondary-fixed":"#281800","secondary-fixed-dim":"#e2c195","error-container":"#ffdad6"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.25rem","space-lg":"2rem","space-md":"1rem","gutter-mobile":"1rem","margin-mobile":"1.25rem","space-sm":"0.5rem","space-xl":"4rem","gutter":"1.5rem","margin":"3rem"},"fontFamily":{"headline-lg-mobile":["Montserrat"],"display-lg-mobile":["Montserrat"],"headline-sm":["Montserrat"],"headline-lg":["Montserrat"],"headline-md":["Montserrat"],"label-sm":["Inter"],"body-sm":["Inter"],"title-lg":["Montserrat"],"label-lg":["Inter"],"body-lg":["Inter"],"body-md":["Inter"],"display-lg":["Montserrat"]},"fontSize":{"headline-lg-mobile":["28px",{"lineHeight":"34px","letterSpacing":"0.05em","fontWeight":"700"}],"display-lg-mobile":["32px",{"lineHeight":"36px","letterSpacing":"0.06em","fontWeight":"700"}],"headline-sm":["20px",{"lineHeight":"26px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-lg":["40px",{"lineHeight":"46px","letterSpacing":"0.06em","fontWeight":"700"}],"headline-md":["28px",{"lineHeight":"34px","letterSpacing":"0.05em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"500"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"400"}],"title-lg":["16px",{"lineHeight":"22px","letterSpacing":"0.04em","fontWeight":"600"}],"label-lg":["12px",{"lineHeight":"16px","letterSpacing":"0.1em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"26px","letterSpacing":"0.01em","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"22px","letterSpacing":"0.01em","fontWeight":"400"}],"display-lg":["56px",{"lineHeight":"60px","letterSpacing":"0.08em","fontWeight":"700"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col pt-6 pb-8"><div class="px-6 mb-10 flex items-center gap-space-sm"><img alt="AUREUS STUDIOS Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkjKUfetYNw5exm13mPbmWG3zocixjRvSO8N0lZz2lJRBm4X4q_BaJOYBMxdMkAwT19lZu_QCRclXprIBUVodpTlzXEgou6vn8skUSsGeyplyHx0D3Nh677mzKcKGQr_TWnIVDO0Q8OlnmSrwkGkQhZqzkg8dH9r0UdMKeSe1pKY7Tc3QXhRGE0ux9EVcS-0LCmZTK9JMNKTPRl7qkoDsUZKqPRZ46iBWDfJDhubhm"/><span class="font-title-lg text-title-lg uppercase text-on-surface">AUREUS</span></div><nav class="flex-1 px-4 flex flex-col gap-space-xs" data-active-classes="bg-primary text-on-primary font-semibold"><a aria-current="page" class="flex items-center px-4 py-3 uppercase transition-colors bg-primary text-on-primary font-semibold" data-path="admin-dashboard" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">dashboard</span>Overview</a><a class="flex items-center px-4 py-3 font-label-lg text-label-lg uppercase text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="product-catalog" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">inventory_2</span>Catalog</a><a class="flex items-center px-4 py-3 font-label-lg text-label-lg uppercase text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="checkout" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">receipt_long</span>Orders</a><a class="flex items-center px-4 py-3 font-label-lg text-label-lg uppercase text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="homepage" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">storefront</span>Storefront</a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="AUREUS STUDIOS Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkjKUfetYNw5exm13mPbmWG3zocixjRvSO8N0lZz2lJRBm4X4q_BaJOYBMxdMkAwT19lZu_QCRclXprIBUVodpTlzXEgou6vn8skUSsGeyplyHx0D3Nh677mzKcKGQr_TWnIVDO0Q8OlnmSrwkGkQhZqzkg8dH9r0UdMKeSe1pKY7Tc3QXhRGE0ux9EVcS-0LCmZTK9JMNKTPRl7qkoDsUZKqPRZ46iBWDfJDhubhm"/><span class="font-label-lg text-label-lg uppercase text-on-surface-variant">Admin Console</span></div><div class="flex items-center gap-space-md"><span class="material-symbols-outlined text-on-surface-variant text-[20px]">notifications</span><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-16 bg-surface"><div class="flex flex-col w-full">
+<div class="px-margin py-space-lg flex flex-col gap-space-xl">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-end justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary tracking-widest block mb-1">01 / EXECUTIVE SUMMARY</span>
+<h2 class="font-headline-md text-headline-md uppercase text-on-surface">Performance Overview</h2>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Q4 2024 • LIVE SYNC</span>
+<span class="w-2 h-2 bg-secondary inline-block"></span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="bg-surface-container-lowest p-6 shadow-sm flex flex-col justify-between gap-space-md group hover:bg-primary hover:text-on-primary transition-colors duration-300">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant group-hover:text-on-primary/70">Total Sales</span>
+<span class="material-symbols-outlined text-[20px] text-secondary group-hover:text-secondary-fixed">payments</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg tracking-tight">$142,850</div>
+<div class="flex items-center gap-1 mt-2">
+<span class="material-symbols-outlined text-[14px] text-secondary group-hover:text-secondary-fixed">trending_up</span>
+<span class="font-label-sm text-label-sm uppercase text-secondary group-hover:text-secondary-fixed">+14.2% vs last quarter</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 shadow-sm flex flex-col justify-between gap-space-md group hover:bg-primary hover:text-on-primary transition-colors duration-300">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant group-hover:text-on-primary/70">Monthly Revenue</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface group-hover:text-on-primary">account_balance_wallet</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg tracking-tight">$38,420</div>
+<div class="flex items-center gap-1 mt-2">
+<span class="material-symbols-outlined text-[14px] text-secondary group-hover:text-secondary-fixed">trending_up</span>
+<span class="font-label-sm text-label-sm uppercase text-secondary group-hover:text-secondary-fixed">+8.4% vs Oct</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 shadow-sm flex flex-col justify-between gap-space-md group hover:bg-primary hover:text-on-primary transition-colors duration-300">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant group-hover:text-on-primary/70">Active Orders</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface group-hover:text-on-primary">local_shipping</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg tracking-tight">184</div>
+<div class="flex items-center gap-1 mt-2">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant group-hover:text-on-primary/70">42 Awaiting Dispatch</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 shadow-sm flex flex-col justify-between gap-space-md group hover:bg-error hover:text-on-error transition-colors duration-300">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant group-hover:text-on-error/80">Low Stock SKUs</span>
+<span class="material-symbols-outlined text-[20px] text-error group-hover:text-on-error">warning</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg tracking-tight text-error group-hover:text-on-error">12</div>
+<div class="flex items-center gap-1 mt-2">
+<span class="font-label-sm text-label-sm uppercase text-error group-hover:text-on-error/90">Action Required</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch">
+<div class="lg:col-span-8 bg-surface-container-lowest p-8 shadow-sm flex flex-col justify-between">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm mb-8">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary tracking-widest block mb-1">02 / ANALYTICS</span>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface">Monthly Revenue &amp; Sales</h3>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 bg-primary inline-block"></span>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Revenue ($)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 bg-secondary-fixed-dim inline-block"></span>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Target</span>
+</div>
+</div>
+</div>
+<div class="relative w-full h-64 flex items-end justify-between gap-4 pt-6 pb-2">
+<div class="flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-[40px] bg-surface-container relative h-full flex items-end">
+<div class="w-full bg-primary transition-all duration-500 group-hover:bg-secondary" style="height: 55%;"></div>
+</div>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">JUN</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-[40px] bg-surface-container relative h-full flex items-end">
+<div class="w-full bg-primary transition-all duration-500 group-hover:bg-secondary" style="height: 68%;"></div>
+</div>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">JUL</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-[40px] bg-surface-container relative h-full flex items-end">
+<div class="w-full bg-primary transition-all duration-500 group-hover:bg-secondary" style="height: 62%;"></div>
+</div>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">AUG</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-[40px] bg-surface-container relative h-full flex items-end">
+<div class="w-full bg-primary transition-all duration-500 group-hover:bg-secondary" style="height: 78%;"></div>
+</div>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">SEP</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-[40px] bg-surface-container relative h-full flex items-end">
+<div class="w-full bg-primary transition-all duration-500 group-hover:bg-secondary" style="height: 85%;"></div>
+</div>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">OCT</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+<div class="w-full max-w-[40px] bg-surface-container relative h-full flex items-end">
+<div class="w-full bg-secondary transition-all duration-500" style="height: 94%;"></div>
+</div>
+<span class="font-label-sm text-label-sm uppercase text-on-surface font-semibold">NOV</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-4 bg-surface-container-low p-8 flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary tracking-widest block mb-1">03 / FULFILLMENT</span>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface mb-6">Order Status Breakdown</h3>
+</div>
+<div class="flex items-center justify-center my-4">
+<svg class="w-40 h-40" viewbox="0 0 120 120">
+<circle class="text-surface-container-highest" cx="60" cy="60" fill="none" r="48" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-primary" cx="60" cy="60" fill="none" r="48" stroke="currentColor" stroke-dasharray="180 301.59" stroke-dashoffset="0" stroke-width="12" transform="rotate(-90 60 60)"></circle>
+<circle class="text-secondary" cx="60" cy="60" fill="none" r="48" stroke="currentColor" stroke-dasharray="80 301.59" stroke-dashoffset="-180" stroke-width="12" transform="rotate(-90 60 60)"></circle>
+<text class="fill-on-surface font-headline-sm text-[18px] font-bold" text-anchor="middle" x="60" y="57">184</text>
+<text class="fill-on-surface-variant font-label-sm text-[8px] uppercase tracking-widest" text-anchor="middle" x="60" y="72">TOTAL</text>
+</svg>
+</div>
+<div class="flex flex-col gap-space-sm mt-4">
+<div class="flex items-center justify-between py-2 bg-surface-container-lowest px-4">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 bg-primary inline-block"></span>
+<span class="font-label-lg text-label-lg uppercase text-on-surface">Delivered</span>
+</div>
+<span class="font-body-md text-body-md font-semibold text-on-surface">60% (110)</span>
+</div>
+<div class="flex items-center justify-between py-2 bg-surface-container-lowest px-4">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 bg-secondary inline-block"></span>
+<span class="font-label-lg text-label-lg uppercase text-on-surface">Shipped</span>
+</div>
+<span class="font-body-md text-body-md font-semibold text-on-surface">26% (48)</span>
+</div>
+<div class="flex items-center justify-between py-2 bg-surface-container-lowest px-4">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 bg-surface-container-highest inline-block"></span>
+<span class="font-label-lg text-label-lg uppercase text-on-surface">Processing</span>
+</div>
+<span class="font-body-md text-body-md font-semibold text-on-surface">14% (26)</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-lg">
+<div class="bg-surface-container-lowest p-8 shadow-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md mb-6">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary tracking-widest block mb-1">04 / CATALOG CONTROL</span>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface">Product &amp; Inventory Management</h3>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 font-label-lg text-label-lg uppercase tracking-widest hover:bg-primary-container transition-colors flex items-center gap-2 self-start sm:self-auto" onclick="alert('Open Add New Product Modal')" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+            Add New Product
+          </button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="py-3 px-4 font-label-sm text-label-sm uppercase text-on-surface-variant">Product</th>
+<th class="py-3 px-4 font-label-sm text-label-sm uppercase text-on-surface-variant">SKU</th>
+<th class="py-3 px-4 font-label-sm text-label-sm uppercase text-on-surface-variant">Category</th>
+<th class="py-3 px-4 font-label-sm text-label-sm uppercase text-on-surface-variant">Price &amp; Discount</th>
+<th class="py-3 px-4 font-label-sm text-label-sm uppercase text-on-surface-variant">Stock Count</th>
+<th class="py-3 px-4 font-label-sm text-label-sm uppercase text-on-surface-variant text-right">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-4 px-4">
+<div class="flex items-center gap-space-md">
+<img class="w-12 h-14 object-cover bg-surface-container" data-alt="Minimalist luxury black wool overcoat on a clean light grey studio background, architectural tailoring, crisp editorial menswear photography, high contrast lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZKD3a7zhRIjM2W47KQE5-FGaAh2x4Z9OUwOgGiB1W4a5gNZlJPs-TEooI7yZRvY54Sbue8Z2tl0rn6UXFmsx_1JTlYJekZXEdPUQ98otA5tTh3pvnf1wAzI7nhc2vqp7oeh2a_aezXncE1f0QTF24Y03Mg-Lmw-IYD6rxPRkbaRqMTdBp-q1xWTEKEck7tjDXSs5Gg7d3wi7raPg6V2RMY_E0RaeJxOh9eJ0u8fWQ"/>
+<div>
+<div class="font-title-lg text-title-lg uppercase text-on-surface">Aureus Wool Overcoat</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Obsidian Black</div>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 font-body-sm text-body-sm text-on-surface-variant">AUR-OW-001</td>
+<td class="py-4 px-4 font-label-sm text-label-sm uppercase text-on-surface">Outerwear</td>
+<td class="py-4 px-4">
+<div class="font-body-md text-body-md font-semibold text-on-surface">$680.00</div>
+<div class="font-label-sm text-label-sm uppercase text-secondary">-15% VIP</div>
+</td>
+<td class="py-4 px-4">
+<span class="bg-surface-container px-3 py-1 font-label-sm text-label-sm uppercase text-on-surface">24 In Stock</span>
+</td>
+<td class="py-4 px-4 text-right">
+<div class="flex items-center justify-end gap-2">
+<button aria-label="Edit" class="p-2 text-on-surface-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button aria-label="Delete" class="p-2 text-on-surface-variant hover:text-error transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="bg-surface-container-low/30 hover:bg-surface-container-low/60 transition-colors">
+<td class="py-4 px-4">
+<div class="flex items-center gap-space-md">
+<img class="w-12 h-14 object-cover bg-surface-container" data-alt="Heavyweight luxury streetwear boxy hoodie in warm sand beige on a neutral studio background, clean minimalist aesthetic, soft directional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9_b2ufkTWpUXiz6JiFz188Dl-gvAsSEd6chRz5FpF-_N1cxg1AyHAoZfda3wbb_xHHR4N4jfd6Os0bKhgJeDaOSw9skqNn5K46OSQSRRf_UohzSOtNw9-5_nvwLhNzZM3jhKFIkpfMY2_VOVrU3itkxLCzs9oqCsWYhYbWWVdmJ5QZoEDJD4W3rf0Sr5TXOlVjLWoM-vHaF1Gz8sotVgWqOJ1ZK2Y9dlwkI1pTCtX"/>
+<div>
+<div class="font-title-lg text-title-lg uppercase text-on-surface">Heavyweight Boxy Hoodie</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Warm Sand</div>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 font-body-sm text-body-sm text-on-surface-variant">AUR-KN-014</td>
+<td class="py-4 px-4 font-label-sm text-label-sm uppercase text-on-surface">Knitwear</td>
+<td class="py-4 px-4">
+<div class="font-body-md text-body-md font-semibold text-on-surface">$240.00</div>
+<div class="font-label-sm text-label-sm uppercase text-on-surface-variant">No Discount</div>
+</td>
+<td class="py-4 px-4">
+<span class="bg-error-container px-3 py-1 font-label-sm text-label-sm uppercase text-on-error-container">4 Low Stock</span>
+</td>
+<td class="py-4 px-4 text-right">
+<div class="flex items-center justify-end gap-2">
+<button aria-label="Edit" class="p-2 text-on-surface-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button aria-label="Delete" class="p-2 text-on-surface-variant hover:text-error transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-4 px-4">
+<div class="flex items-center gap-space-md">
+<img class="w-12 h-14 object-cover bg-surface-container" data-alt="Tailored wide-leg pleated mens trousers in charcoal grey, luxury minimalist fashion photography on crisp white studio backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy0p_S3HjBq8TOwE1oqamU79m9avjKRRi9TvKvmV_T1PxAl90LyOIYuBGILn9qitHl-A_e5OIn8NmJ4FFZhISDxXujcvP-k42UZaCiWUBxasPker43iSHKeH1UoTPAAr2sb-_2WZlHOcqiKTDxpKV9fIUSqIoTyodCoADT2Jr0wsVtQLAKjTsJDExso9BGqGLT3uRPxR-HnFwDeM_XVto_-wO53XFt-66MKiHuWogS"/>
+<div>
+<div class="font-title-lg text-title-lg uppercase text-on-surface">Pleated Wide Trouser</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Charcoal</div>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 font-body-sm text-body-sm text-on-surface-variant">AUR-TR-008</td>
+<td class="py-4 px-4 font-label-sm text-label-sm uppercase text-on-surface">Tailoring</td>
+<td class="py-4 px-4">
+<div class="font-body-md text-body-md font-semibold text-on-surface">$320.00</div>
+<div class="font-label-sm text-label-sm uppercase text-secondary">-10% Seasonal</div>
+</td>
+<td class="py-4 px-4">
+<span class="bg-surface-container px-3 py-1 font-label-sm text-label-sm uppercase text-on-surface">41 In Stock</span>
+</td>
+<td class="py-4 px-4 text-right">
+<div class="flex items-center justify-end gap-2">
+<button aria-label="Edit" class="p-2 text-on-surface-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button aria-label="Delete" class="p-2 text-on-surface-variant hover:text-error transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 shadow-sm">
+<div class="flex items-center justify-between mb-6">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary tracking-widest block mb-1">05 / DISPATCH LOG</span>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface">Recent Customer Orders</h3>
+</div>
+<a class="font-label-lg text-label-lg uppercase text-on-surface hover:text-secondary transition-colors" href="#">View All Orders →</a>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="py-3 px-4 font-label-sm text-label-sm uppercase text-on-surface-variant">Order ID</th>
+<th class="py-3 px-4 font-label-sm text-label-sm uppercase text-on-surface-variant">Customer</th>
+<th class="py-3 px-4 font-label-sm text-label-sm uppercase text-on-surface-variant">Items</th>
+<th class="py-3 px-4 font-label-sm text-label-sm uppercase text-on-surface-variant">Total</th>
+<th class="py-3 px-4 font-label-sm text-label-sm uppercase text-on-surface-variant text-right">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-4 px-4 font-label-lg text-label-lg text-on-surface">#AUR-8492</td>
+<td class="py-4 px-4 font-body-md text-body-md text-on-surface">Julian Vance</td>
+<td class="py-4 px-4 font-body-sm text-body-sm text-on-surface-variant">2 Items • Wool Overcoat, Knit</td>
+<td class="py-4 px-4 font-body-md text-body-md font-semibold text-on-surface">$920.00</td>
+<td class="py-4 px-4 text-right">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 font-label-sm text-label-sm uppercase">Processing</span>
+</td>
+</tr>
+<tr class="bg-surface-container-low/30 hover:bg-surface-container-low/60 transition-colors">
+<td class="py-4 px-4 font-label-lg text-label-lg text-on-surface">#AUR-8491</td>
+<td class="py-4 px-4 font-body-md text-body-md text-on-surface">Marcus Sterling</td>
+<td class="py-4 px-4 font-body-sm text-body-sm text-on-surface-variant">1 Item • Pleated Wide Trouser</td>
+<td class="py-4 px-4 font-body-md text-body-md font-semibold text-on-surface">$320.00</td>
+<td class="py-4 px-4 text-right">
+<span class="bg-surface-container-highest text-on-surface px-3 py-1 font-label-sm text-label-sm uppercase">Shipped</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-4 px-4 font-label-lg text-label-lg text-on-surface">#AUR-8490</td>
+<td class="py-4 px-4 font-body-md text-body-md text-on-surface">Elena Rostova</td>
+<td class="py-4 px-4 font-body-sm text-body-sm text-on-surface-variant">3 Items • Seasonal Capsule</td>
+<td class="py-4 px-4 font-body-md text-body-md font-semibold text-on-surface">$1,240.00</td>
+<td class="py-4 px-4 text-right">
+<span class="bg-primary text-on-primary px-3 py-1 font-label-sm text-label-sm uppercase">Delivered</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>
